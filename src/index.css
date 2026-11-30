@@ -1,0 +1,148 @@
+:root {
+  --pino: #12372a;
+  --arandano: #a4243b;
+  --nieve: #f7f5f0;
+  --oro: #c99a2e;
+  --tinta: #1b1f1d;
+}
+
+body {
+  margin: 0;
+  font-family: 'Nunito', sans-serif;
+  background: var(--nieve);
+  color: var(--tinta);
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Mountains of Christmas', cursive;
+}
+
+.sitio {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Sección de títulos */
+.titulo {
+  background: var(--pino);
+  color: var(--nieve);
+  padding: 1.5rem 1rem;
+  border-bottom: 4px solid var(--oro);
+}
+.titulo h1 {
+  font-size: clamp(2.2rem, 6vw, 3.6rem);
+  margin: 0;
+}
+.titulo p {
+  margin: 0.25rem 0 0;
+}
+
+/* Sección del menú */
+.menu {
+  background: var(--arandano);
+  padding: 0.25rem 0;
+}
+.menu .nav-link {
+  color: var(--nieve);
+  font-weight: 700;
+}
+.menu .nav-link:hover {
+  color: var(--oro);
+}
+.menu .nav-link.activo {
+  color: var(--oro);
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+/* Contenido + redes */
+.cuerpo {
+  flex: 1;
+  padding: 1.5rem;
+}
+.contenido {
+  padding-right: 1.5rem;
+}
+.redes {
+  border-left: 2px solid var(--oro);
+  padding-left: 1.5rem;
+}
+@media (max-width: 767px) {
+  .redes {
+    border-left: none;
+    border-top: 2px solid var(--oro);
+    padding: 1.5rem 0 0;
+    margin-top: 1.5rem;
+  }
+}
+.btn-red {
+  background: var(--pino);
+  color: var(--nieve);
+  border: none;
+}
+.btn-red:hover {
+  background: var(--arandano);
+  color: var(--nieve);
+}
+
+/* Footer */
+.pie {
+  background: var(--pino);
+  color: var(--nieve);
+  padding: 1rem;
+  border-top: 4px solid var(--oro);
+}
+
+/* Card propio */
+.tarjeta {
+  background: #fff;
+  border: 2px solid var(--pino);
+  border-radius: 6px;
+  overflow: hidden;
+  height: 100%;
+}
+.tarjeta-img {
+  width: 100%;
+  display: block;
+}
+.tarjeta-cuerpo {
+  padding: 1rem;
+}
+.tarjeta-etiqueta {
+  color: var(--arandano);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+/* Carrusel y galería */
+.caption-navidad {
+  background: rgba(18, 55, 42, 0.75);
+  border-radius: 6px;
+}
+.foto {
+  border-radius: 6px;
+  border: 3px solid var(--oro);
+  width: 100%;
+}
+
+/* Lista de regalos */
+.tachado {
+  text-decoration: line-through;
+  color: #777;
+}
+
+:focus-visible {
+  outline: 3px solid var(--oro);
+  outline-offset: 2px;
+}
+.foto {
+  height: 250px;
+  object-fit: cover;
+}
+.carousel-item img {
+  height: 420px;
+  object-fit: cover;
+}
